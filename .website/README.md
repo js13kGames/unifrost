@@ -4,6 +4,7 @@ genres:
   - adventure
 # See github.com/js13kGames/hello-world for supported frontmatter
 post: "https://nallebeorn.se/blog/js13k2026-post-mortem/"
+directors_cut: "https://www.newgrounds.com/portal/view/1065274"
 ---
 
 Gallop, leap, and fling yourself across the clouds in search of the seven lost shards of the Bifrost in this 3D platformer!
@@ -35,7 +36,8 @@ I regularly used a chatbot to help answer questions about APIs, algorithms and
 language details. One function was predominantly LLM-generated.
 I used no agentic AI.
 
-## Wavedash
-[https://wavedash.com/games/unifrost](https://wavedash.com/games/unifrost)
-
-Includes a few achievements and a speedrun leaderboard.
+## Director's cut
+An enhanced post-jam version is available on
+[Wavedash](https://wavedash.com/games/unifrost),
+[Newgrounds](https://www.newgrounds.com/portal/view/1065274),
+and [itch.io](https://nallebeorn.itch.io/unifrost).
